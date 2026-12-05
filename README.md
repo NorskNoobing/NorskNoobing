@@ -20,7 +20,7 @@
 <p align="center">
   <!-- TODO-IST:START -->
 🏆  10,405 Karma Points           
-🌸  Completed 1 tasks today           
+🌸  Completed 0 tasks today           
 ✅  Completed 787 tasks so far           
 ⏳  Longest streak is 5 days
 <!-- TODO-IST:END -->
